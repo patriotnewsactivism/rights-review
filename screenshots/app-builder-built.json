@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "American Injustice · The Review Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 785,
+      "bodyTextHash": "6bb9e974831cbb2b8d8362763dafa57b552b11d5beeca432aa0e7a78829c063e",
+      "bodyTextPrefix": "TEMPLATE American Injustice Same set. Then you argue. ON AIR THE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "American Injustice · The Review Desk",
+      "hasCanvas": false,
+      "bodyTextLen": 582,
+      "bodyTextHash": "b661757a3164ecc8fc6f2b74aee8c2b6567319a9b336d7fdf8f4031c49371050",
+      "bodyTextPrefix": "TEMPLATE American Injustice ON AIR THE SET NIGHT CLAIM 0:00 Rive",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --color-ink: #0e0e0c;
+  --color-panel: #171714;
+  --color-panel-2: #24211c;
+  --color-line: #3a342c;
+  --color-cream: #f4efe6;
+  --color-mute: #a39888;
+  --color-brass: #e0b56a;
+  --color-live: #e23b2f;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-ink);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  input,
+  textarea {
+    font: inherit;
+  }
+}
+
+@keyframes tally {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes eq {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.tally {
+  animation: tally 1.4s ease-in-out infinite;
+}
+
+.eq-bar {
+  height: 1.25rem;
+  transform-origin: bottom;
+  animation: eq 0.7s ease-in-out infinite alternate;
+}
+
+.eq-bar:nth-child(2) {
+  animation-delay: 0.12s;
+  height: 0.9rem;
+}
+.eq-bar:nth-child(3) {
+  animation-delay: 0.22s;
+  height: 1.4rem;
+}
+.eq-bar:nth-child(4) {
+  animation-delay: 0.05s;
+  height: 0.75rem;
+}
+.eq-bar:nth-child(5) {
+  animation-delay: 0.18s;
+  height: 1.1rem;
+}
+
+.mirror {
+  transform: scaleX(-1);
+}
+
+.tool-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tool-row > button {
+  min-width: 0;
+  justify-content: center;
+}
+
+.tool-row > button {
+  flex-shrink: 0;
+}
+
+@media (min-width: 1024px) {
+  .tool-row {
+    display: flex;
+    flex-wrap: wrap;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .tool-row > button {
+    flex-shrink: 0;
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tally,
+  .eq-bar {
+    animation: none;
+  }
+}
